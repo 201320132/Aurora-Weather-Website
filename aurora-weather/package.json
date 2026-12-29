@@ -1,0 +1,12 @@
+{
+  "name": "aurora-weather",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aurora Weather Telegram Bot",
+  "scripts": {
+    "start": "node telegram-weather.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  }
+}
